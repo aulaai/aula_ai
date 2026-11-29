@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aula AI | ذكاؤك، ومساحتك، وتفوقك — B2B EdTech SaaS</title>
+  <title>Aula AI | ذكاؤك، ومساحتك، وتفوقك</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-light: #F5F8FC;
@@ -27,850 +27,811 @@
       --border-dark: rgba(182, 207, 230, 0.16);
       --radius-xl: 22px;
       --radius-md: 14px;
-      --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
 
     body {
-      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
-      background-color: var(--bg-light);
-      color: var(--text-dark);
+      font-family: 'Cairo', 'Plus Jakarta Sans', Tahoma, Arial, sans-serif;
+      background-color: #F5F8FC;
+      color: #0A1C30;
       line-height: 1.72;
       overflow-x: hidden;
     }
 
-    body.en {
-      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
-    }
+    body.en { font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif; }
 
-    .network-bg {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.55;
-      background-image:
-        radial-gradient(circle at 18% 22%, rgba(24, 158, 235, 0.12) 0, transparent 36%),
-        radial-gradient(circle at 82% 75%, rgba(10, 88, 202, 0.1) 0, transparent 40%);
-    }
-
-    .container {
-      position: relative;
-      z-index: 1;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 28px;
-    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 
     header {
-      position: sticky;
-      top: 0;
-      z-index: 200;
-      background: rgba(245, 248, 252, 0.92);
-      backdrop-filter: blur(14px);
+      position: sticky; top: 0; z-index: 200;
+      background: rgba(245, 248, 252, 0.95);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-light);
     }
 
     .nav-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 74px;
-      gap: 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 72px; gap: 16px;
     }
 
     .brand-mark {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--brand-navy);
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      font-size: 1.05rem;
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--brand-navy);
+      font-weight: 900; letter-spacing: 1.5px; font-size: 1.05rem;
     }
 
-    .brand-mark img, .brand-mark svg {
-      width: 34px;
-      height: 34px;
-      object-fit: contain;
-    }
+    .brand-mark img, .brand-mark svg { width: 36px; height: 36px; object-fit: contain; }
 
-    .nav-menu {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      list-style: none;
-    }
-
+    .nav-menu { display: flex; align-items: center; gap: 20px; list-style: none; }
     .nav-menu a {
-      text-decoration: none;
-      color: var(--text-muted);
-      font-weight: 700;
-      font-size: 0.88rem;
-      padding: 6px 2px;
-      position: relative;
-      transition: color 0.25s var(--ease);
+      text-decoration: none; color: var(--text-muted);
+      font-weight: 700; font-size: 0.88rem; transition: color 0.2s;
     }
-
-    .nav-menu a:hover, .nav-menu a.active {
-      color: var(--brand-navy);
-    }
-
-    .nav-menu a::after {
-      content: "";
-      position: absolute;
-      inset-inline-start: 0;
-      bottom: 0;
-      width: 0;
-      height: 2px;
-      background: var(--brand-blue);
-      transition: width 0.25s var(--ease);
-    }
-
-    .nav-menu a:hover::after, .nav-menu a.active::after {
-      width: 100%;
-    }
+    .nav-menu a:hover { color: var(--brand-blue); }
 
     .lang-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: transparent;
-      border: 1.5px solid rgba(10, 88, 202, 0.35);
-      border-radius: 999px;
-      padding: 6px 16px;
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 800;
-      color: var(--brand-navy);
-      cursor: pointer;
-      transition: all 0.25s var(--ease);
+      background: transparent; border: 1.5px solid rgba(10, 88, 202, 0.4);
+      border-radius: 999px; padding: 6px 16px; font-family: inherit;
+      font-size: 0.85rem; font-weight: 800; color: var(--brand-navy); cursor: pointer;
     }
-
-    .lang-pill:hover {
-      background: var(--brand-navy);
-      color: #fff;
-      border-color: var(--brand-navy);
-    }
-
-    .floating-logo-btn {
-      position: fixed;
-      bottom: 24px;
-      inset-inline-end: 24px;
-      z-index: 190;
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      background: var(--bg-dark);
-      border: 2px solid rgba(99, 197, 247, 0.35);
-      box-shadow: 0 12px 28px rgba(6, 24, 44, 0.32);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none;
-      transition: transform 0.3s var(--ease);
-    }
-
-    .floating-logo-btn:hover {
-      transform: scale(1.08);
-    }
-
-    .floating-logo-btn img, .floating-logo-btn svg {
-      width: 30px;
-      height: 30px;
-      object-fit: contain;
-    }
-
-    [data-reveal] {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
-    }
-
-    [data-reveal].in-view {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .lang-pill:hover { background: var(--brand-navy); color: #fff; }
 
     .hero-section {
-      min-height: calc(100vh - 74px);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 64px 24px;
-      position: relative;
-    }
-
-    .hero-constellation {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .hero-center-box {
-      position: relative;
-      z-index: 1;
-      max-width: 780px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
+      min-height: 88vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center;
+      padding: 60px 24px;
+      background: radial-gradient(circle at 50% 35%, rgba(24, 158, 235, 0.12), transparent 60%);
     }
 
     .hero-emblem {
-      width: 148px;
-      height: 148px;
-      border-radius: 34px;
-      background: #FFFFFF;
-      padding: 16px;
-      box-shadow: 0 22px 50px rgba(7, 30, 56, 0.09);
-      border: 1px solid rgba(24, 158, 235, 0.22);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 24px;
-      animation: gentleFloat 4.5s ease-in-out infinite;
+      width: 140px; height: 140px; border-radius: 32px;
+      background: #FFFFFF; padding: 14px;
+      box-shadow: 0 20px 45px rgba(7, 30, 56, 0.1);
+      border: 1px solid rgba(24, 158, 235, 0.25);
+      display: flex; align-items: center; justify-content: center; margin-bottom: 22px;
     }
-
-    @keyframes gentleFloat {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-7px); }
-    }
-
-    .hero-emblem img, .hero-emblem svg {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
+    .hero-emblem img, .hero-emblem svg { width: 100%; height: 100%; object-fit: contain; }
 
     .hero-wordmark {
-      font-size: clamp(2.1rem, 4.5vw, 3.3rem);
-      font-weight: 800;
-      letter-spacing: 8px;
-      color: var(--brand-navy);
-      margin-bottom: 10px;
-      text-transform: uppercase;
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem); font-weight: 900;
+      letter-spacing: 8px; color: var(--brand-navy); margin-bottom: 8px;
     }
 
-    .hero-origin {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
+    .hero-origin { font-size: 0.94rem; color: var(--text-muted); font-weight: 700; margin-bottom: 12px; }
 
     .hero-motto {
-      font-family: 'Playfair Display', 'Cairo', serif;
-      font-style: italic;
-      font-size: clamp(1.85rem, 3.8vw, 2.9rem);
-      color: var(--brand-blue);
-      font-weight: 700;
-      line-height: 1.25;
-      margin-bottom: 20px;
+      font-family: 'Playfair Display', 'Cairo', serif; font-style: italic;
+      font-size: clamp(1.8rem, 3.8vw, 2.8rem); color: var(--brand-blue);
+      font-weight: 800; line-height: 1.25; margin-bottom: 18px;
     }
 
-    .hero-summary {
-      font-size: 1.02rem;
-      color: var(--text-muted);
-      max-width: 650px;
-      margin-bottom: 28px;
-    }
+    .hero-summary { font-size: 1.04rem; color: var(--text-muted); max-width: 660px; margin-bottom: 28px; }
 
-    .hero-cta-group {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-    }
+    .hero-cta-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
     .btn-navy {
-      background: var(--brand-navy);
-      color: #fff;
-      text-decoration: none;
-      padding: 12px 26px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      transition: transform 0.25s var(--ease), background 0.25s var(--ease);
+      background: var(--brand-navy); color: #fff; text-decoration: none;
+      padding: 12px 26px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
     }
-
-    .btn-navy:hover {
-      background: var(--brand-blue);
-      transform: translateY(-2px);
-    }
+    .btn-navy:hover { background: var(--brand-blue); }
 
     .btn-outline {
-      background: #fff;
-      color: var(--brand-navy);
-      text-decoration: none;
-      padding: 11px 24px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      border: 1.5px solid rgba(10, 88, 202, 0.28);
-      transition: transform 0.25s var(--ease), border-color 0.25s var(--ease);
+      background: #fff; color: var(--brand-navy); text-decoration: none;
+      padding: 11px 24px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
+      border: 1.5px solid rgba(10, 88, 202, 0.3);
     }
 
-    .btn-outline:hover {
-      border-color: var(--brand-blue);
-      transform: translateY(-2px);
-    }
+    section { padding: 84px 0; }
+    .section-dark { background-color: var(--bg-dark); color: var(--text-light); }
+    .section-header { margin-bottom: 44px; }
+    .section-num { font-size: 0.82rem; font-weight: 800; letter-spacing: 2px; color: var(--brand-cyan); margin-bottom: 6px; }
+    .section-title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 900; line-height: 1.18; margin-bottom: 10px; }
+    .section-subtitle { font-size: 1.04rem; color: var(--text-muted); max-width: 720px; }
+    .section-dark .section-subtitle { color: var(--text-light-muted); }
 
-    section {
-      padding: 92px 0;
-    }
-
-    .section-dark {
-      background-color: var(--bg-dark);
-      color: var(--text-light);
-    }
-
-    .section-header {
-      margin-bottom: 48px;
-    }
-
-    .section-num {
-      font-size: 0.82rem;
-      font-weight: 800;
-      letter-spacing: 2px;
-      color: var(--brand-cyan);
-      margin-bottom: 8px;
-    }
-
-    .section-title {
-      font-size: clamp(2.1rem, 4vw, 3.1rem);
-      font-weight: 900;
-      line-height: 1.18;
-      margin-bottom: 12px;
-    }
-
-    .section-subtitle {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-      max-width: 720px;
-    }
-
-    .section-dark .section-subtitle {
-      color: var(--text-light-muted);
-    }
-
-    .problem-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-
+    .problem-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
     .problem-card {
-      background: var(--bg-card-light);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-xl);
-      padding: 36px 28px;
-      text-align: center;
-      transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+      background: var(--bg-card-light); border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl); padding: 34px 26px; text-align: center;
     }
+    .problem-card h3 { font-size: 1.18rem; font-weight: 800; color: var(--brand-navy); margin-bottom: 10px; }
+    .problem-stat { font-size: 2.2rem; font-weight: 900; color: var(--brand-blue); margin-bottom: 12px; }
+    .problem-stat small { font-size: 0.9rem; color: var(--text-muted); }
+    .problem-card p { font-size: 0.94rem; color: var(--text-muted); }
 
-    .problem-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 18px 36px rgba(7, 30, 56, 0.07);
-    }
-
-    .problem-icon {
-      width: 48px;
-      height: 48px;
-      margin: 0 auto 18px;
-      color: var(--brand-blue);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .problem-card h3 {
-      font-size: 1.18rem;
-      font-weight: 800;
-      color: var(--brand-navy);
-      margin-bottom: 12px;
-    }
-
-    .problem-stat {
-      font-size: 2.35rem;
-      font-weight: 900;
-      color: var(--brand-blue);
-      line-height: 1.1;
-      margin-bottom: 14px;
-    }
-
-    .problem-stat small {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--text-muted);
-    }
-
-    .problem-card p {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-    }
-
-    .solution-split {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .solution-rows {
-      display: flex;
-      flex-direction: column;
-    }
-
+    .solution-split { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; }
     .sol-row {
-      padding: 24px 0;
-      border-bottom: 1px solid var(--border-dark);
-      display: flex;
-      align-items: flex-start;
-      gap: 18px;
+      padding: 22px 0; border-bottom: 1px solid var(--border-dark);
+      display: flex; align-items: flex-start; gap: 16px;
     }
-
-    .sol-row:last-child {
-      border-bottom: none;
-    }
-
-    .sol-idx {
-      font-size: 0.85rem;
-      font-weight: 800;
-      color: var(--brand-cyan);
-      padding-top: 4px;
-      min-width: 28px;
-    }
-
-    .sol-row h3 {
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 6px;
-      color: #fff;
-    }
-
-    .sol-row p {
-      font-size: 0.95rem;
-      color: var(--text-light-muted);
-    }
+    .sol-row:last-child { border-bottom: none; }
+    .sol-idx { font-size: 0.88rem; font-weight: 800; color: var(--brand-cyan); padding-top: 4px; }
+    .sol-row h3 { font-size: 1.22rem; font-weight: 800; margin-bottom: 6px; color: #fff; }
+    .sol-row p { font-size: 0.95rem; color: var(--text-light-muted); }
 
     .loop-diagram {
-      position: relative;
-      width: 320px;
-      height: 320px;
-      margin: 0 auto;
-      border-radius: 50%;
-      border: 1.5px solid rgba(99, 197, 247, 0.28);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 36px;
+      position: relative; width: 300px; height: 300px; margin: 0 auto;
+      border-radius: 50%; border: 1.5px solid rgba(99, 197, 247, 0.35);
+      display: flex; align-items: center; justify-content: center; text-align: center; padding: 30px;
     }
-
-    .loop-center-text {
-      font-family: 'Playfair Display', 'Cairo', serif;
-      font-size: 1.32rem;
-      letter-spacing: 2px;
-      line-height: 1.45;
-      color: #E2F1FC;
-      font-weight: 700;
-    }
-
+    .loop-center-text { font-size: 1.25rem; letter-spacing: 2px; color: #E2F1FC; font-weight: 800; }
     .loop-node {
-      position: absolute;
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      background: var(--bg-dark-card);
-      border: 1.5px solid var(--brand-cyan);
-      color: #fff;
-      font-weight: 800;
-      font-size: 0.88rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+      position: absolute; width: 52px; height: 52px; border-radius: 50%;
+      background: var(--bg-dark-card); border: 1.5px solid var(--brand-cyan);
+      color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center;
     }
+    .loop-node.n1 { top: -26px; left: 50%; transform: translateX(-50%); }
+    .loop-node.n2 { bottom: 20px; right: -8px; }
+    .loop-node.n3 { bottom: 20px; left: -8px; }
 
-    .loop-node.n1 { top: -28px; left: 50%; transform: translateX(-50%); }
-    .loop-node.n2 { bottom: 22px; right: -10px; }
-    .loop-node.n3 { bottom: 22px; left: -10px; }
-
-    .product-split {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 44px;
-      align-items: center;
-    }
-
-    .spec-table-list {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .spec-brand-title {
-      font-family: 'Playfair Display', 'Plus Jakarta Sans', serif;
-      font-size: 2rem;
-      font-weight: 700;
-      color: var(--brand-navy);
-      margin-bottom: 4px;
-    }
-
-    .spec-brand-sub {
-      font-style: italic;
-      color: var(--brand-blue);
-      font-weight: 700;
-      margin-bottom: 24px;
-    }
-
+    .product-split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .spec-brand-title { font-size: 2rem; font-weight: 900; color: var(--brand-navy); }
+    .spec-brand-sub { color: var(--brand-blue); font-weight: 700; margin-bottom: 20px; }
     .spec-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 15px 0;
-      border-bottom: 1px solid var(--border-light);
-      gap: 16px;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 14px 0; border-bottom: 1px solid var(--border-light); gap: 16px;
     }
-
-    .spec-item span:first-child {
-      color: var(--text-muted);
-      font-weight: 700;
-    }
-
-    .spec-item strong {
-      color: var(--brand-navy);
-      font-weight: 800;
-    }
+    .spec-item span { color: var(--text-muted); font-weight: 700; }
+    .spec-item strong { color: var(--brand-navy); font-weight: 800; }
 
     .interactive-stage {
-      background: var(--bg-card-light);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-xl);
-      padding: 28px;
-      box-shadow: 0 20px 45px rgba(7, 30, 56, 0.06);
+      background: var(--bg-card-light); border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl); padding: 24px;
     }
-
     .smart-screen-mockup {
       background: linear-gradient(155deg, #071E38 0%, #0E3560 100%);
-      border-radius: 18px;
-      padding: 22px;
-      color: #fff;
-      border: 3px solid #1E4976;
-      position: relative;
-      overflow: hidden;
+      border-radius: 16px; padding: 20px; color: #fff; border: 3px solid #1E4976;
     }
-
     .screen-top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.78rem;
-      color: var(--brand-sky);
-      margin-bottom: 14px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex; justify-content: space-between; font-size: 0.78rem;
+      color: var(--brand-sky); margin-bottom: 12px; padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     }
-
     .model-viewport {
-      height: 190px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
+      height: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center;
       background: radial-gradient(circle, rgba(24, 158, 235, 0.22) 0%, transparent 70%);
-      border-radius: 12px;
-      margin-bottom: 14px;
-      cursor: grab;
-      user-select: none;
+      border-radius: 12px; cursor: pointer;
     }
-
     .cube-3d {
-      width: 84px;
-      height: 84px;
-      border: 2px solid var(--brand-sky);
-      border-radius: 18px;
-      background: linear-gradient(135deg, rgba(24, 158, 235, 0.35), rgba(10, 88, 202, 0.65));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 900;
-      font-size: 1.05rem;
-      box-shadow: 0 12px 30px rgba(24, 158, 235, 0.35);
+      width: 96px; height: 84px; border: 2px solid var(--brand-sky); border-radius: 16px;
+      background: linear-gradient(135deg, rgba(24, 158, 235, 0.35), rgba(10, 88, 202, 0.7));
+      display: flex; align-items: center; justify-content: center; font-weight: 900;
       transition: transform 0.2s ease-out;
     }
-
-    .stage-controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      justify-content: center;
-      margin-top: 14px;
-    }
-
+    .stage-controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
     .stage-btn {
-      background: #fff;
-      color: var(--brand-navy);
-      border: 1px solid var(--border-light);
-      border-radius: 999px;
-      padding: 7px 14px;
-      font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s var(--ease);
+      background: #fff; color: var(--brand-navy); border: 1px solid var(--border-light);
+      border-radius: 999px; padding: 7px 14px; font-family: inherit;
+      font-size: 0.8rem; font-weight: 700; cursor: pointer;
     }
+    .stage-btn.active, .stage-btn:hover { background: var(--brand-blue); color: #fff; }
 
-    .stage-btn.active, .stage-btn:hover {
-      background: var(--brand-blue);
-      color: #fff;
-      border-color: var(--brand-blue);
-    }
-
-    .timeline-6 {
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
-      gap: 16px;
-      position: relative;
-      margin-top: 24px;
-    }
-
-    .timeline-6::before {
-      content: "";
-      position: absolute;
-      top: 56px;
-      inset-inline-start: 4%;
-      inset-inline-end: 4%;
-      height: 1.5px;
-      background: rgba(10, 88, 202, 0.25);
-      z-index: 0;
-    }
-
-    .t-step {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-      padding: 0 6px;
-    }
-
-    .t-num {
-      font-size: 0.8rem;
-      font-weight: 800;
-      color: var(--brand-blue);
-      margin-bottom: 14px;
-    }
-
+    .timeline-6 { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; margin-top: 20px; }
+    .t-step { text-align: center; padding: 12px 6px; }
+    .t-num { font-size: 0.82rem; font-weight: 800; color: var(--brand-blue); margin-bottom: 10px; }
     .t-circle {
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: var(--bg-light);
-      border: 1.5px solid var(--brand-blue);
-      margin: 0 auto 18px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--brand-navy);
-      box-shadow: 0 6px 18px rgba(10, 88, 202, 0.1);
-      transition: transform 0.25s var(--ease), background 0.25s var(--ease), color 0.25s var(--ease);
+      width: 54px; height: 54px; border-radius: 50%; background: var(--bg-light);
+      border: 1.5px solid var(--brand-blue); margin: 0 auto 14px;
+      display: flex; align-items: center; justify-content: center; color: var(--brand-navy); font-weight: 900;
     }
-
-    .t-step:hover .t-circle {
-      background: var(--brand-blue);
-      color: #fff;
-      transform: translateY(-4px);
-    }
-
-    .t-step h3 {
-      font-size: 0.98rem;
-      font-weight: 800;
-      color: var(--brand-navy);
-      margin-bottom: 8px;
-    }
-
-    .t-step p {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      line-height: 1.6;
-    }
+    .t-step h3 { font-size: 0.98rem; font-weight: 800; color: var(--brand-navy); margin-bottom: 6px; }
+    .t-step p { font-size: 0.84rem; color: var(--text-muted); }
 
     .bmc-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      background: var(--bg-card-light);
+      display: grid; grid-template-columns: repeat(5, 1fr);
+      border: 1px solid var(--border-light); border-radius: var(--radius-xl);
+      overflow: hidden; background: var(--bg-card-light);
     }
-
-    .bmc-col {
-      display: flex;
-      flex-direction: column;
-      border-inline-end: 1px solid var(--border-light);
-    }
-
-    .bmc-col:last-child {
-      border-inline-end: none;
-    }
-
-    .bmc-cell {
-      padding: 22px 18px;
-      flex: 1;
-      border-bottom: 1px solid var(--border-light);
-      transition: background 0.25s var(--ease);
-    }
-
-    .bmc-cell:last-child {
-      border-bottom: none;
-    }
-
-    .bmc-cell:hover {
-      background: #E3EEF9;
-    }
-
-    .bmc-col.bmc-center {
-      background: var(--bg-dark);
-      color: #fff;
-    }
-
-    .bmc-col.bmc-center .bmc-cell:hover {
-      background: var(--bg-dark-card);
-    }
-
-    .bmc-cell h4 {
-      font-size: 0.92rem;
-      font-weight: 800;
-      color: var(--brand-blue);
-      margin-bottom: 12px;
-    }
-
-    .bmc-col.bmc-center h4 {
-      color: var(--brand-sky);
-    }
-
-    .bmc-cell ul {
-      list-style: none;
-      font-size: 0.85rem;
-      color: var(--text-dark);
-    }
-
-    .bmc-col.bmc-center ul {
-      color: var(--text-light-muted);
-    }
-
-    .bmc-cell ul li {
-      margin-bottom: 8px;
-      padding-inline-start: 14px;
-      position: relative;
-    }
-
-    .bmc-cell ul li::before {
-      content: "•";
-      position: absolute;
-      inset-inline-start: 0;
-      color: var(--brand-cyan);
-      font-weight: 900;
-    }
-
+    .bmc-col { display: flex; flex-direction: column; border-inline-end: 1px solid var(--border-light); }
+    .bmc-col:last-child { border-inline-end: none; }
+    .bmc-cell { padding: 20px 16px; flex: 1; border-bottom: 1px solid var(--border-light); }
+    .bmc-cell:last-child { border-bottom: none; }
+    .bmc-col.bmc-center { background: var(--bg-dark); color: #fff; }
+    .bmc-cell h4 { font-size: 0.92rem; font-weight: 800; color: var(--brand-blue); margin-bottom: 10px; }
+    .bmc-col.bmc-center h4 { color: var(--brand-sky); }
+    .bmc-cell ul { list-style: none; font-size: 0.84rem; }
+    .bmc-cell ul li { margin-bottom: 7px; padding-inline-start: 14px; position: relative; }
+    .bmc-cell ul li::before { content: "•"; position: absolute; inset-inline-start: 0; color: var(--brand-cyan); }
     .bmc-bottom {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      border: 1px solid var(--border-light);
-      border-top: none;
-      border-radius: 0 0 var(--radius-xl) var(--radius-xl);
-      background: var(--bg-card-light);
-      overflow: hidden;
+      display: grid; grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--border-light); border-top: none;
+      border-radius: 0 0 var(--radius-xl) var(--radius-xl); background: var(--bg-card-light);
     }
 
     .market-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      border: 1px solid var(--border-dark);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      background: var(--bg-dark-card);
-      margin-bottom: 22px;
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--border-dark); border-radius: var(--radius-xl);
+      overflow: hidden; background: var(--bg-dark-card); margin-bottom: 20px;
     }
-
-    .market-card {
-      padding: 36px 22px;
-      text-align: center;
-      border-inline-end: 1px solid var(--border-dark);
-      transition: background 0.25s var(--ease);
-    }
-
-    .market-card:last-child {
-      border-inline-end: none;
-    }
-
-    .market-card:hover {
-      background: var(--bg-dark-elevated);
-    }
-
-    .market-metric {
-      font-family: 'Playfair Display', 'Cairo', serif;
-      font-size: 2.1rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 8px;
-    }
-
-    .market-name {
-      font-weight: 800;
-      color: var(--brand-sky);
-      font-size: 0.96rem;
-      margin-bottom: 4px;
-    }
-
-    .market-desc {
-      font-size: 0.84rem;
-      color: var(--text-light-muted);
-    }
-
+    .market-card { padding: 32px 20px; text-align: center; border-inline-end: 1px solid var(--border-dark); }
+    .market-card:last-child { border-inline-end: none; }
+    .market-metric { font-size: 2rem; font-weight: 900; color: #fff; margin-bottom: 8px; }
+    .market-name { font-weight: 800; color: var(--brand-sky); font-size: 0.96rem; margin-bottom: 4px; }
+    .market-desc { font-size: 0.84rem; color: var(--text-light-muted); }
     .market-banner {
-      border: 1px solid var(--border-dark);
-      border-radius: var(--radius-md);
-      padding: 18px 24px;
-      text-align: center;
-      background: rgba(11, 37, 66, 0.7);
-      font-weight: 700;
-      color: var(--text-light);
-      font-size: 0.96rem;
+      border: 1px solid var(--border-dark); border-radius: var(--radius-md);
+      padding: 16px 22px; text-align: center; background: rgba(11, 37, 66, 0.8); font-weight: 700;
     }
 
-    .comp-wrap {
-      overflow-x: auto;
-      border-radius: var(--radius-xl);
-      border: 1px solid var(--border-light);
-      background: #fff;
+    .comp-wrap { overflow-x: auto; border-radius: var(--radius-xl); border: 1px solid var(--border-light); background: #fff; }
+    .comp-table { width: 100%; border-collapse: collapse; min-width: 640px; }
+    .comp-table th, .comp-table td { padding: 16px 20px; text-align: center; border-bottom: 1px solid var(--border-light); font-size: 0.92rem; }
+    .comp-table th:first-child, .comp-table td:first-child { text-align: start; font-weight: 800; color: var(--brand-navy); background: var(--bg-card-light); }
+    .comp-table th.aula-col { background: var(--bg-dark); color: #fff; font-weight: 900; }
+    .comp-table td.aula-col { background: rgba(10, 88, 202, 0.06); font-weight: 800; color: var(--brand-navy); }
+
+    .summit-split { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+    .qa-card-dark {
+      background: var(--bg-dark-card); border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md); padding: 18px 20px; margin-bottom: 14px;
+    }
+    .qa-card-dark h4 { color: var(--brand-sky); font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
+    .qa-card-dark .en-quote { direction: ltr; text-align: left; font-size: 0.88rem; color: #fff; font-weight: 600; margin-bottom: 6px; }
+    .qa-card-dark .ar-quote { font-size: 0.88rem; color: var(--text-light-muted); }
+
+    .summit-box {
+      background: var(--bg-dark-card); border: 1px solid var(--border-dark);
+      border-radius: var(--radius-xl); padding: 24px; margin-bottom: 14px;
+    }
+    .summit-box.accent-box { background: linear-gradient(135deg, var(--brand-blue), var(--brand-cyan)); border: none; color: #fff; }
+    .summit-box small { display: block; font-size: 0.82rem; font-weight: 700; opacity: 0.88; margin-bottom: 6px; }
+    .summit-box .big-val { font-size: 1.85rem; font-weight: 900; }
+
+    .closing-footer {
+      background: var(--bg-dark); color: var(--text-light);
+      text-align: center; padding: 72px 24px 52px; border-top: 1px solid var(--border-dark);
+    }
+    .footer-emblem {
+      width: 64px; height: 64px; margin: 0 auto 16px; background: #fff;
+      border-radius: 16px; padding: 8px; display: flex; align-items: center; justify-content: center;
+    }
+    .footer-emblem img, .footer-emblem svg { width: 100%; height: 100%; object-fit: contain; }
+    .footer-motto { font-size: clamp(1.7rem, 3.5vw, 2.4rem); font-weight: 800; color: #fff; margin-bottom: 12px; }
+    .closing-footer p { max-width: 600px; margin: 0 auto 24px; color: var(--text-light-muted); }
+    .back-top-btn {
+      display: inline-block; background: var(--bg-light); color: var(--brand-navy);
+      text-decoration: none; padding: 11px 28px; border-radius: 999px; font-weight: 800;
     }
 
-    .comp-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 680px;
+    @media (max-width: 960px) {
+      .timeline-6 { grid-template-columns: repeat(2, 1fr); }
+      .bmc-grid, .market-grid, .problem-grid, .solution-split, .product-split, .summit-split, .bmc-bottom { grid-template-columns: 1fr; }
+      .nav-menu { display: none; }
     }
+  </style>
+</head>
+<body>
 
-    .comp-table th, .comp-table td {
-      padding: 18px 22px;
-      text-align: center;
-      border-bottom: 1px solid var(--border-light);
-      font-size: 0.93rem;
-    }
+  <header>
+    <div class="container nav-bar">
+      <a href="#top" class="brand-mark">
+        <img src="logo.png" alt="Aula AI" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <svg style="display:none;" viewBox="0 0 64 64" fill="none">
+          <rect width="64" height="64" rx="16" fill="#071E38"/>
+          <path d="M32 14L48 48H40L36.5 40H27.5L24 48H16L32 14ZM32 26L29.5 33H34.5L32 26Z" fill="#189EEB"/>
+          <circle cx="48" cy="18" r="4" fill="#63C5F7"/>
+        </svg>
+        <span>AULA AI</span>
+      </a>
 
-    .comp-table th:first-child, .comp-table td:first-child {
-      text-align: start;
-      font-weight: 800;
-      color: var(--brand-navy);
-      background: var(--bg-card-li
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#problem" data-i18n="nav_problem">المشكلة</a></li>
+          <li><a href="#solution" data-i18n="nav_solution">الحل</a></li>
+          <li><a href="#product" data-i18n="nav_product">النظام</a></li>
+          <li><a href="#process" data-i18n="nav_process">آلية الاستخدام</a></li>
+          <li><a href="#model" data-i18n="nav_model">النموذج</a></li>
+          <li><a href="#market" data-i18n="nav_market">الفئة المستهدفة</a></li>
+          <li><a href="#compare" data-i18n="nav_compare">المقارنة</a></li>
+          <li><a href="#summit" data-i18n="nav_summit">القمة والمقيّمون</a></li>
+        </ul>
+      </nav>
+
+      <button class="lang-pill" id="langSwitch" type="button">ع &nbsp;|&nbsp; EN</button>
+    </div>
+  </header>
+
+  <section class="hero-section" id="top">
+    <div class="hero-emblem">
+      <img src="logo.png" alt="شعار Aula AI" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+      <svg style="display:none;" viewBox="0 0 120 120" fill="none">
+        <rect x="8" y="8" width="104" height="104" rx="26" fill="#071E38"/>
+        <path d="M60 28L88 90H75L69 75H51L45 90H32L60 28ZM60 48L55 63H65L60 48Z" fill="#189EEB"/>
+        <circle cx="88" cy="32" r="7" fill="#63C5F7"/>
+      </svg>
+    </div>
+
+    <div class="hero-wordmark">AULA AI</div>
+    <div class="hero-origin" data-i18n="hero_origin">سلطنة عُمان · برمجيات التعليم الذكية (B2B EdTech SaaS)</div>
+    <div class="hero-motto" data-i18n="hero_motto">ذكاؤك، ومساحتك، وتفوقك</div>
+    <p class="hero-summary" data-i18n="hero_desc">
+      شركة برمجيات 100% نبني نظاماً برمجياً متكاملاً بالذكاء الاصطناعي يربط تطبيق هاتف الطالب بالشاشات الذكية الموجودة مسبقاً في الفصول الدراسية — دون الحاجة لأي أجهزة أو شاشات جديدة.
+    </p>
+    <div class="hero-cta-group">
+      <a href="#process" class="btn-navy" data-i18n="hero_btn1">استكشف آلية الاستخدام (6 خطوات)</a>
+      <a href="#summit" class="btn-outline" data-i18n="hero_btn2">قمة الويب قطر 2027</a>
+    </div>
+  </section>
+
+  <section id="problem">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">01 · THE PROBLEM</div>
+        <h2 class="section-title" data-i18n="prob_title">المشكلة</h2>
+        <p class="section-subtitle" data-i18n="prob_sub">ثلاثة تحديات يومية داخل الفصول الدراسية وبيئات التعلم تُضعف التركيز وتحدّ من عمق الفهم.</p>
+      </div>
+
+      <div class="problem-grid">
+        <div class="problem-card">
+          <h3 data-i18n="p1_title">التشتت الرقمي الخانق</h3>
+          <div class="problem-stat" data-i18n="p1_stat">100% <small>فقدان تركيز</small></div>
+          <p data-i18n="p1_desc">إشعارات الهواتف والتطبيقات المشتتة تسرق انتباه الطالب أثناء الحصة وتفصل ذهنه عن شرح المعلم.</p>
+        </div>
+        <div class="problem-card">
+          <h3 data-i18n="p2_title">مواد تعليمية جامدة</h3>
+          <div class="problem-stat" data-i18n="p2_stat">2D <small>ملفات مسطحة</small></div>
+          <p data-i18n="p2_desc">اعتماد الدروس على ملفات PDF جامدة تفتقر للتجسيد ثلاثي الأبعاد التفاعلي الذي يساعد الطالب على تصور المفاهيم.</p>
+        </div>
+        <div class="problem-card">
+          <h3 data-i18n="p3_title">تعلّم سطحي للاختبارات</h3>
+          <div class="problem-stat" data-i18n="p3_stat">حفظ مؤقت</div>
+          <p data-i18n="p3_desc">يدرس الطالب لاجتياز الاختبار فقط بالحفظ السريع بدلاً من بناء فهم عميق ومستدام للمادة العلمية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solution" class="section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">02 · THE SOLUTION</div>
+        <h2 class="section-title" data-i18n="sol_title">الحل</h2>
+        <p class="section-subtitle" data-i18n="sol_sub">نظام برمجي متكامل يربط تطبيق هاتف الطالب بالشاشات الذكية الموجودة مسبقاً في المدارس والجامعات.</p>
+      </div>
+
+      <div class="solution-split">
+        <div>
+          <div class="sol-row">
+            <div class="sol-idx">01</div>
+            <div>
+              <h3 data-i18n="s1_t">برمجيات 100% دون أجهزة جديدة</h3>
+              <p data-i18n="s1_d">نعمل مباشرة على الشاشات الذكية التي تمتلكها المدارس والجامعات مسبقاً — لا نبيع شاشات ولا أجهزة ولا جدراناً.</p>
+            </div>
+          </div>
+          <div class="sol-row">
+            <div class="sol-idx">02</div>
+            <div>
+              <h3 data-i18n="s2_t">مزامنة الهاتف وحجب المشتتات</h3>
+              <p data-i18n="s2_d">تطبيق مرافق على هاتف الطالب يفعّل وضع التركيز تلقائياً طوال الجلسة الدراسية ليمنع التطبيقات المشتتة.</p>
+            </div>
+          </div>
+          <div class="sol-row">
+            <div class="sol-idx">03</div>
+            <div>
+              <h3 data-i18n="s3_t">تحويل PDF إلى 3D ومعلم صوتي ذكي</h3>
+              <p data-i18n="s3_d">نحوّل الملفات الجامدة إلى مجسمات ثلاثية الأبعاد تفاعلية على الشاشة يمكن للطالب تدويرها ومحاورتها كمعلم شخصي.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="loop-diagram">
+          <div class="loop-node n1">01</div>
+          <div class="loop-node n2">02</div>
+          <div class="loop-node n3">03</div>
+          <div class="loop-center-text">SMART CLASSROOM<br/>ECOSYSTEM</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="product">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">03 · THE SYSTEM</div>
+        <h2 class="section-title" data-i18n="prod_title">النظام البرمجي</h2>
+        <p class="section-subtitle" data-i18n="prod_sub">تجربة تفاعلية تجمع تطبيق الهاتف الذكي مع واجهة الشاشة الذكية — جرّب تدوير المجسم أو تبديل الوضع أدناه.</p>
+      </div>
+
+      <div class="product-split">
+        <div>
+          <div class="spec-brand-title">AULA AI</div>
+          <div class="spec-brand-sub">B2B EdTech SaaS Platform</div>
+          <div class="spec-item"><span data-i18n="sp1_k">طبيعة المنتج</span><strong data-i18n="sp1_v">برمجيات 100% (100% Software)</strong></div>
+          <div class="spec-item"><span data-i18n="sp2_k">التوافق مع الأجهزة</span><strong data-i18n="sp2_v">الشاشات الذكية الموجودة مسبقاً + الهواتف الذكية</strong></div>
+          <div class="spec-item"><span data-i18n="sp3_k">القدرات الأساسية</span><strong data-i18n="sp3_v">حجب المشتتات + تحويل PDF إلى 3D + معلم صوتي ذكي</strong></div>
+          <div class="spec-item"><span data-i18n="sp4_k">نموذج الترخيص</span><strong data-i18n="sp4_v">اشتراك سنوي لكل فصل ذكي (Per Smart Classroom)</strong></div>
+        </div>
+
+        <div class="interactive-stage">
+          <div class="smart-screen-mockup">
+            <div class="screen-top-bar">
+              <span id="screenModeLabel">وضع العرض: مجسم ثلاثي الأبعاد تفاعلي (3D)</span>
+              <span>● Focus Mode Active</span>
+            </div>
+            <div class="model-viewport" id="viewport3D">
+              <div class="cube-3d" id="cube3D">3D PDF</div>
+              <small style="margin-top: 12px; color: #B6CFE6; font-size: 0.78rem;" id="stageHint">حرّك المؤشر للتفاعل مع المجسم ومحاورة المعلم الذكي</small>
+            </div>
+          </div>
+          <div class="stage-controls">
+            <button class="stage-btn active" type="button" data-mode="3d" data-i18n="btn_m1">مجسم 3D تفاعلي</button>
+            <button class="stage-btn" type="button" data-mode="focus" data-i18n="btn_m2">وضع التركيز (حجب المشتتات)</button>
+            <button class="stage-btn" type="button" data-mode="tutor" data-i18n="btn_m3">المعلم الصوتي الذكي</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="background: var(--bg-white); border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">04 · HOW IT WORKS</div>
+        <h2 class="section-title" data-i18n="proc_title">آلية الاستخدام</h2>
+        <p class="section-subtitle" data-i18n="proc_sub">من مسح رمز QR إلى حفظ رحلة التعلم — ست خطوات برمجية متصلة داخل الحصة الدراسية.</p>
+      </div>
+
+      <div class="timeline-6">
+        <div class="t-step"><div class="t-num">01</div><div class="t-circle">QR</div><h3 data-i18n="st1_t">الدخول الذكي</h3><p data-i18n="st1_d">يمسح الطالب رمز QR على الشاشة ويسجّل الدخول بمعرفه الأكاديمي.</p></div>
+        <div class="t-step"><div class="t-num">02</div><div class="t-circle">PDF</div><h3 data-i18n="st2_t">رفع المحتوى</h3><p data-i18n="st2_d">يرفع المعلم أو الطالب المادة الدراسية أو الفصل المخصص للجلسة.</p></div>
+        <div class="t-step"><div class="t-num">03</div><div class="t-circle">🔒</div><h3 data-i18n="st3_t">وضع التركيز</h3><p data-i18n="st3_d">يُفعَّل وضع التركيز على هاتف الطالب لحجب التطبيقات المشتتة طوال الجلسة.</p></div>
+        <div class="t-step"><div class="t-num">04</div><div class="t-circle">3D</div><h3 data-i18n="st4_t">التفاعل ثلاثي الأبعاد</h3><p data-i18n="st4_d">يحوّل الذكاء الاصطناعي ملف PDF إلى مجسم 3D تفاعلي يحاور الطالب كمعلم ذكي.</p></div>
+        <div class="t-step"><div class="t-num">05</div><div class="t-circle">✓</div><h3 data-i18n="st5_t">التقييم المتقدم</h3><p data-i18n="st5_d">يختبر النظام مدى استيعاب الطالب الفعلي للدرس بعمق وليس الحفظ المؤقت.</p></div>
+        <div class="t-step"><div class="t-num">06</div><div class="t-circle">☁</div><h3 data-i18n="st6_t">حفظ رحلة التعلم</h3><p data-i18n="st6_d">تُحفظ جميع مخرجات الجلسة في حساب الطالب ليعود إليها متى احتاج.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="model">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">05 · BUSINESS MODEL</div>
+        <h2 class="section-title" data-i18n="bmc_title">نموذج العمل</h2>
+        <p class="section-subtitle" data-i18n="bmc_sub">إطار Aula AI البرمجي القابل للتوسع (B2B EdTech SaaS) لكل فصل دراسي ذكي.</p>
+      </div>
+
+      <div class="bmc-grid">
+        <div class="bmc-col">
+          <div class="bmc-cell">
+            <h4 data-i18n="bmc_kp_t">الشركاء الرئيسيون</h4>
+            <ul>
+              <li data-i18n="bmc_kp_1">المدارس الخاصة والحكومية</li>
+              <li data-i18n="bmc_kp_2">الجامعات والكليات</li>
+              <li data-i18n="bmc_kp_3">مراكز التدريب والتعلم</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bmc-col">
+          <div class="bmc-cell">
+            <h4 data-i18n="bmc_ka_t">الأنشطة الرئيسية</h4>
+            <ul>
+              <li data-i18n="bmc_ka_1">تطوير محرك تحويل PDF إلى 3D</li>
+              <li data-i18n="bmc_ka_2">تطوير المعلم الصوتي الذكي</li>
+            </ul>
+          </div>
+          <div class="bmc-cell">
+            <h4 data-i18n="bmc_kr_t">الموارد الرئيسية</h4>
+            <ul>
+              <li data-i18n="bmc_kr_1">الفريق البرمجي والتقني</li>
+              <li data-i18n="bmc_kr_2">نماذج الذكاء الاصطناعي التفاعلية</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bmc-col bmc-center">
+          <div class="bmc-cell">
+            <h4 data-i18n="bmc_vp_t">القيمة المقدّمة</h4>
+            <ul>
+              <li data-i18n="bmc_vp_1">برمجيات 100% دون تكلفة أجهزة جديدة</li>
+              <li data-i18n="bmc_vp_2">حجب مشتتات الهاتف أثناء الحصة</li>
+              <li data-i18n="bmc_vp_3">تحويل فوري للمنهج إلى مجسمات 3D</li>
+              <li data-i18n="bmc_vp_4">معلم شخصي ذكي وتقييم عميق</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bmc-col">
+          <div class="bmc-cell">
+            <h4 data-i18n="bmc_cr_t">علاقات العملاء</h4>
+            <ul>
+              <li data-i18n="bmc_cr_1">برامج تجريبية (Pilots) للمدارس</li>
+              <li data-i18n="bmc_cr_2">عقود ترخيص سنوية مرنة</li>
+            </ul>
+          </div>
+          <div class="bmc-cell">
+            <h4 data-i18n="bmc_ch_t">القنوات</h4>
+            <ul>
+              <li data-i18n="bmc_ch_1">المبيعات المباشرة للمؤسسات (B2B)</li>
+              <li data-i18n="bmc_ch_2">العروض الحية في المؤتمرات</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bmc-col">
+          <div class="bmc-cell">
+            <h4 data-i18n="bmc_cs_t">الفئات المستهدفة</h4>
+            <ul>
+              <li data-i18n="bmc_cs_1">مدارس التعليم الأساسي والثانوي (K-12)</li>
+              <li data-i18n="bmc_cs_2">الجامعات والكليات</li>
+              <li data-i18n="bmc_cs_3">مراكز التعلم والتدريب</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="bmc-bottom">
+        <div class="bmc-cell" style="border-inline-end: 1px solid var(--border-light);">
+          <h4 data-i18n="bmc_cost_t">هيكل التكاليف</h4>
+          <ul><li data-i18n="bmc_cost_1">الحوسبة السحابية ومعالجة الذكاء الاصطناعي (3D & Voice)</li></ul>
+        </div>
+        <div class="bmc-cell">
+          <h4 data-i18n="bmc_rev_t">مصادر الإيرادات (B2B SaaS)</h4>
+          <ul><li data-i18n="bmc_rev_1">اشتراك سنوي مرخّص لكل فصل دراسي ذكي (Per Smart Classroom)</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="market" class="section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">06 · TARGET MARKET</div>
+        <h2 class="section-title" data-i18n="mkt_title">الفئة المستهدفة والتوسع</h2>
+        <p class="section-subtitle" data-i18n="mkt_sub">ننطلق من سلطنة عُمان لخدمة المؤسسات التعليمية التي تمتلك شاشات ذكية، مع خطة توسع عبر الشرق الأوسط وشمال أفريقيا.</p>
+      </div>
+
+      <div class="market-grid">
+        <div class="market-card"><div class="market-metric">K-12</div><div class="market-name" data-i18n="m1_n">المدارس الخاصة والحكومية</div><div class="market-desc" data-i18n="m1_d">فصول ذكية تفاعلية بدون أجهزة إضافية</div></div>
+        <div class="market-card"><div class="market-metric">HEIs</div><div class="market-name" data-i18n="m2_n">الجامعات والكليات</div><div class="market-desc" data-i18n="m2_d">تجسيد 3D للمقررات الهندسية والطبية والعلمية</div></div>
+        <div class="market-card"><div class="market-metric">Centers</div><div class="market-name" data-i18n="m3_n">مراكز التعلم والتدريب</div><div class="market-desc" data-i18n="m3_d">جلسات مركزة وتقييم استيعاب عميق</div></div>
+        <div class="market-card"><div class="market-metric">MENA</div><div class="market-name" data-i18n="m4_n">عُمان والشرق الأوسط</div><div class="market-desc" data-i18n="m4_d">توسع إقليمي مرن باشتراك لكل فصل</div></div>
+      </div>
+
+      <div class="market-banner" data-i18n="mkt_banner">ميزة التوسع: لأن التسعير مرخّص لكل فصل ذكي، تستطيع المدرسة البدء بعدد محدود من الفصول ثم التوسع تدريجياً بسهولة.</div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">07 · COMPETITIVE COMPARISON</div>
+        <h2 class="section-title" data-i18n="cmp_title">المقارنة التنافسية</h2>
+        <p class="section-subtitle" data-i18n="cmp_sub">تجمع Aula AI ثلاث قدرات جوهرية في مسار واحد داخل الفصل دون الحاجة لأجهزة جديدة.</p>
+      </div>
+
+      <div class="comp-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th data-i18n="th_c1">المعيار</th>
+              <th class="aula-col">AULA AI</th>
+              <th data-i18n="th_c3">الشاشات التقليدية</th>
+              <th data-i18n="th_c4">تطبيقات التعليم المنفردة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-i18n="tr1_1">تكلفة الأجهزة الجديدة</td><td class="aula-col" data-i18n="tr1_2">صفر (برمجيات 100%)</td><td data-i18n="tr1_3">مرتفعة (شراء شاشات وأجهزة)</td><td data-i18n="tr1_4">تعتمد على جهاز الطالب فقط</td></tr>
+            <tr><td data-i18n="tr2_1">حجب مشتتات الهاتف</td><td class="aula-col" data-i18n="tr2_2">مزامنة تلقائية طوال الجلسة</td><td data-i18n="tr2_3">غير متوفر</td><td data-i18n="tr2_4">تطبيقات منفصلة غير مربوطة بالفصل</td></tr>
+            <tr><td data-i18n="tr3_1">تحويل PDF إلى 3D</td><td class="aula-col" data-i18n="tr3_2">تحويل فوري تفاعلي على الشاشة</td><td data-i18n="tr3_3">عرض ملفات جامدة فقط</td><td data-i18n="tr3_4">مكتبات جاهزة محدودة</td></tr>
+            <tr><td data-i18n="tr4_1">المعلم الصوتي الذكي</td><td class="aula-col" data-i18n="tr4_2">مدمج مع المجسم ثلاثي الأبعاد</td><td data-i18n="tr4_3">غير متوفر</td><td data-i18n="tr4_4">محادثة نصية منفصلة عن الدرس</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="summit" class="section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-num">08 · WEB SUMMIT QATAR 2027 & Q&A</div>
+        <h2 class="section-title" data-i18n="sum_title">قمة الويب قطر 2027 وردود المقيّمين</h2>
+        <p class="section-subtitle" data-i18n="sum_sub">جاهزون لعرض النموذج الأولي (MVP) والتواصل مع المستثمرين والمؤسسات الأكاديمية في المنطقة.</p>
+      </div>
+
+      <div class="summit-split">
+        <div>
+          <div class="qa-card-dark">
+            <h4 data-i18n="qa1_q">سؤال: هل تصنعون الشاشات؟</h4>
+            <div class="en-quote">"No, we are 100% software. Our platform runs on the smart displays schools and universities already own."</div>
+            <div class="ar-quote" data-i18n="qa1_a">لا، نحن برمجيات 100%. منصتنا تعمل على الشاشات الذكية التي تمتلكها المدارس والجامعات مسبقاً.</div>
+          </div>
+          <div class="qa-card-dark">
+            <h4 data-i18n="qa2_q">سؤال: ما الذي يميزكم؟</h4>
+            <div class="en-quote">"We combine distraction-blocking mobile sync, instant PDF-to-3D conversion, and an AI voice tutor in one classroom workflow, with no new hardware."</div>
+            <div class="ar-quote" data-i18n="qa2_a">نجمع بين حجب مشتتات الهاتف، والتحويل الفوري لملفات PDF إلى مجسمات 3D، والمعلم الصوتي الذكي في مسار واحد دون أجهزة جديدة.</div>
+          </div>
+          <div class="qa-card-dark">
+            <h4 data-i18n="qa3_q">سؤال: من هو العميل المستهدف وكيف تربحون؟</h4>
+            <div class="en-quote">"Our customers are K-12 schools, universities, and learning centers in Oman and the MENA region. We charge an annual B2B SaaS license per smart classroom."</div>
+            <div class="ar-quote" data-i18n="qa3_a">عملاؤنا هم المدارس والجامعات ومراكز التعلم في عُمان والشرق الأوسط، ونعتمد اشتراكاً سنوياً لكل فصل ذكي.</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="summit-box"><small data-i18n="sb1_l">المرحلة الحالية</small><div class="big-val" data-i18n="sb1_v">تطوير النموذج الأولي (MVP)</div></div>
+          <div class="summit-box"><small data-i18n="sb2_l">الهدف من قمة الويب قطر 2027</small><div class="big-val" style="font-size: 1.3rem;" data-i18n="sb2_v">عرض النموذج مباشرة · لقاء مستثمري EdTech · شراكات أكاديمية للتوسع في الشرق الأوسط</div></div>
+          <div class="summit-box accent-box"><small data-i18n="sb3_l">نموذج التوسع</small><div class="big-val">B2B EdTech SaaS</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="closing-footer">
+    <div class="footer-emblem">
+      <img src="logo.png" alt="Aula AI" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+      <svg style="display:none;" viewBox="0 0 64 64" fill="none">
+        <path d="M32 10L50 52H41L37 42H27L23 52H14L32 10ZM32 25L29 35H35L32 25Z" fill="#071E38"/>
+        <circle cx="49" cy="15" r="5" fill="#189EEB"/>
+      </svg>
+    </div>
+    <div class="footer-motto" data-i18n="foot_motto">ذكاؤك، ومساحتك، وتفوقك</div>
+    <p data-i18n="foot_p">تساعد Aula AI الطلاب على التركيز، ورؤية دروسهم بثلاثية الأبعاد، وفهمها بعمق — برمجيات 100% للفصول الذكية.</p>
+    <a href="#top" class="back-top-btn" data-i18n="back_top">العودة إلى الأعلى</a>
+  </footer>
+
+  <script>
+    const i18nData = {
+      ar: {
+        nav_problem: "المشكلة", nav_solution: "الحل", nav_product: "النظام", nav_process: "آلية الاستخدام",
+        nav_model: "النموذج", nav_market: "الفئة المستهدفة", nav_compare: "المقارنة", nav_summit: "القمة والمقيّمون",
+        hero_origin: "سلطنة عُمان · برمجيات التعليم الذكية (B2B EdTech SaaS)",
+        hero_motto: "ذكاؤك، ومساحتك، وتفوقك",
+        hero_desc: "شركة برمجيات 100% نبني نظاماً برمجياً متكاملاً بالذكاء الاصطناعي يربط تطبيق هاتف الطالب بالشاشات الذكية الموجودة مسبقاً في الفصول الدراسية — دون الحاجة لأي أجهزة أو شاشات جديدة.",
+        hero_btn1: "استكشف آلية الاستخدام (6 خطوات)", hero_btn2: "قمة الويب قطر 2027",
+        prob_title: "المشكلة", prob_sub: "ثلاثة تحديات يومية داخل الفصول الدراسية وبيئات التعلم تُضعف التركيز وتحدّ من عمق الفهم.",
+        p1_title: "التشتت الرقمي الخانق", p1_stat: "100% <small>فقدان تركيز</small>", p1_desc: "إشعارات الهواتف والتطبيقات المشتتة تسرق انتباه الطالب أثناء الحصة وتفصل ذهنه عن شرح المعلم.",
+        p2_title: "مواد تعليمية جامدة", p2_stat: "2D <small>ملفات مسطحة</small>", p2_desc: "اعتماد الدروس على ملفات PDF جامدة تفتقر للتجسيد ثلاثي الأبعاد التفاعلي الذي يساعد الطالب على تصور المفاهيم.",
+        p3_title: "تعلّم سطحي للاختبارات", p3_stat: "حفظ مؤقت", p3_desc: "يدرس الطالب لاجتياز الاختبار فقط بالحفظ السريع بدلاً من بناء فهم عميق ومستدام للمادة العلمية.",
+        sol_title: "الحل", sol_sub: "نظام برمجي متكامل يربط تطبيق هاتف الطالب بالشاشات الذكية الموجودة مسبقاً في المدارس والجامعات.",
+        s1_t: "برمجيات 100% دون أجهزة جديدة", s1_d: "نعمل مباشرة على الشاشات الذكية التي تمتلكها المدارس والجامعات مسبقاً — لا نبيع شاشات ولا أجهزة ولا جدراناً.",
+        s2_t: "مزامنة الهاتف وحجب المشتتات", s2_d: "تطبيق مرافق على هاتف الطالب يفعّل وضع التركيز تلقائياً طوال الجلسة الدراسية ليمنع التطبيقات المشتتة.",
+        s3_t: "تحويل PDF إلى 3D ومعلم صوتي ذكي", s3_d: "نحوّل الملفات الجامدة إلى مجسمات ثلاثية الأبعاد تفاعلية على الشاشة يمكن للطالب تدويرها ومحاورتها كمعلم شخصي.",
+        prod_title: "النظام البرمجي", prod_sub: "تجربة تفاعلية تجمع تطبيق الهاتف الذكي مع واجهة الشاشة الذكية — جرّب تدوير المجسم أو تبديل الوضع أدناه.",
+        sp1_k: "طبيعة المنتج", sp1_v: "برمجيات 100% (100% Software)",
+        sp2_k: "التوافق مع الأجهزة", sp2_v: "الشاشات الذكية الموجودة مسبقاً + الهواتف الذكية",
+        sp3_k: "القدرات الأساسية", sp3_v: "حجب المشتتات + تحويل PDF إلى 3D + معلم صوتي ذكي",
+        sp4_k: "نموذج الترخيص", sp4_v: "اشتراك سنوي لكل فصل ذكي (Per Smart Classroom)",
+        btn_m1: "مجسم 3D تفاعلي", btn_m2: "وضع التركيز (حجب المشتتات)", btn_m3: "المعلم الصوتي الذكي",
+        proc_title: "آلية الاستخدام", proc_sub: "من مسح رمز QR إلى حفظ رحلة التعلم — ست خطوات برمجية متصلة داخل الحصة الدراسية.",
+        st1_t: "الدخول الذكي", st1_d: "يمسح الطالب رمز QR على الشاشة ويسجّل الدخول بمعرفه الأكاديمي.",
+        st2_t: "رفع المحتوى", st2_d: "يرفع المعلم أو الطالب المادة الدراسية أو الفصل المخصص للجلسة.",
+        st3_t: "وضع التركيز", st3_d: "يُفعَّل وضع التركيز على هاتف الطالب لحجب التطبيقات المشتتة طوال الجلسة.",
+        st4_t: "التفاعل ثلاثي الأبعاد", st4_d: "يحوّل الذكاء الاصطناعي ملف PDF إلى مجسم 3D تفاعلي يحاور الطالب كمعلم ذكي.",
+        st5_t: "التقييم المتقدم", st5_d: "يختبر النظام مدى استيعاب الطالب الفعلي للدرس بعمق وليس الحفظ المؤقت.",
+        st6_t: "حفظ رحلة التعلم", st6_d: "تُحفظ جميع مخرجات الجلسة في حساب الطالب ليعود إليها متى احتاج.",
+        bmc_title: "نموذج العمل", bmc_sub: "إطار Aula AI البرمجي القابل للتوسع (B2B EdTech SaaS) لكل فصل دراسي ذكي.",
+        bmc_kp_t: "الشركاء الرئيسيون", bmc_kp_1: "المدارس الخاصة والحكومية", bmc_kp_2: "الجامعات والكليات", bmc_kp_3: "مراكز التدريب والتعلم",
+        bmc_ka_t: "الأنشطة الرئيسية", bmc_ka_1: "تطوير محرك تحويل PDF إلى 3D", bmc_ka_2: "تطوير المعلم الصوتي الذكي",
+        bmc_kr_t: "الموارد الرئيسية", bmc_kr_1: "الفريق البرمجي والتقني", bmc_kr_2: "نماذج الذكاء الاصطناعي التفاعلية",
+        bmc_vp_t: "القيمة المقدّمة", bmc_vp_1: "برمجيات 100% دون تكلفة أجهزة جديدة", bmc_vp_2: "حجب مشتتات الهاتف أثناء الحصة", bmc_vp_3: "تحويل فوري للمنهج إلى مجسمات 3D", bmc_vp_4: "معلم شخصي ذكي وتقييم عميق",
+        bmc_cr_t: "علاقات العملاء", bmc_cr_1: "برامج تجريبية (Pilots) للمدارس", bmc_cr_2: "عقود ترخيص سنوية مرنة",
+        bmc_ch_t: "القنوات", bmc_ch_1: "المبيعات المباشرة للمؤسسات (B2B)", bmc_ch_2: "العروض الحية في المؤتمرات",
+        bmc_cs_t: "الفئات المستهدفة", bmc_cs_1: "مدارس التعليم الأساسي والثانوي (K-12)", bmc_cs_2: "الجامعات والكليات", bmc_cs_3: "مراكز التعلم والتدريب",
+        bmc_cost_t: "هيكل التكاليف", bmc_cost_1: "الحوسبة السحابية ومعالجة الذكاء الاصطناعي (3D & Voice)",
+        bmc_rev_t: "مصادر الإيرادات (B2B SaaS)", bmc_rev_1: "اشتراك سنوي مرخّص لكل فصل دراسي ذكي (Per Smart Classroom)",
+        mkt_title: "الفئة المستهدفة والتوسع", mkt_sub: "ننطلق من سلطنة عُمان لخدمة المؤسسات التعليمية التي تمتلك شاشات ذكية، مع خطة توسع عبر الشرق الأوسط وشمال أفريقيا.",
+        m1_n: "المدارس الخاصة والحكومية", m1_d: "فصول ذكية تفاعلية بدون أجهزة إضافية",
+        m2_n: "الجامعات والكليات", m2_d: "تجسيد 3D للمقررات الهندسية والطبية والعلمية",
+        m3_n: "مراكز التعلم والتدريب", m3_d: "جلسات مركزة وتقييم استيعاب عميق",
+        m4_n: "عُمان والشرق الأوسط", m4_d: "توسع إقليمي مرن باشتراك لكل فصل",
+        mkt_banner: "ميزة التوسع: لأن التسعير مرخّص لكل فصل ذكي، تستطيع المدرسة البدء بعدد محدود من الفصول ثم التوسع تدريجياً بسهولة.",
+        cmp_title: "المقارنة التنافسية", cmp_sub: "تجمع Aula AI ثلاث قدرات جوهرية في مسار واحد داخل الفصل دون الحاجة لأجهزة جديدة.",
+        th_c1: "المعيار", th_c3: "الشاشات التقليدية", th_c4: "تطبيقات التعليم المنفردة",
+        tr1_1: "تكلفة الأجهزة الجديدة", tr1_2: "صفر (برمجيات 100%)", tr1_3: "مرتفعة (شراء شاشات وأجهزة)", tr1_4: "تعتمد على جهاز الطالب فقط",
+        tr2_1: "حجب مشتتات الهاتف", tr2_2: "مزامنة تلقائية طوال الجلسة", tr2_3: "غير متوفر", tr2_4: "تطبيقات منفصلة غير مربوطة بالفصل",
+        tr3_1: "تحويل PDF إلى 3D", tr3_2: "تحويل فوري تفاعلي على الشاشة", tr3_3: "عرض ملفات جامدة فقط", tr3_4: "مكتبات جاهزة محدودة",
+        tr4_1: "المعلم الصوتي الذكي", tr4_2: "مدمج مع المجسم ثلاثي الأبعاد", tr4_3: "غير متوفر", tr4_4: "محادثة نصية منفصلة عن الدرس",
+        sum_title: "قمة الويب قطر 2027 وردود المقيّمين", sum_sub: "جاهزون لعرض النموذج الأولي (MVP) والتواصل مع المستثمرين والمؤسسات الأكاديمية في المنطقة.",
+        qa1_q: "سؤال: هل تصنعون الشاشات؟", qa1_a: "لا، نحن برمجيات 100%. منصتنا تعمل على الشاشات الذكية التي تمتلكها المدارس والجامعات مسبقاً.",
+        qa2_q: "سؤال: ما الذي يميزكم؟", qa2_a: "نجمع بين حجب مشتتات الهاتف، والتحويل الفوري لملفات PDF إلى مجسمات 3D، والمعلم الصوتي الذكي في مسار واحد دون أجهزة جديدة.",
+        qa3_q: "سؤال: من هو العميل المستهدف وكيف تربحون؟", qa3_a: "عملاؤنا هم المدارس والجامعات ومراكز التعلم في عُمان والشرق الأوسط، ونعتمد اشتراكاً سنوياً لكل فصل ذكي.",
+        sb1_l: "المرحلة الحالية", sb1_v: "تطوير النموذج الأولي (MVP)",
+        sb2_l: "الهدف من قمة الويب قطر 2027", sb2_v: "عرض النموذج مباشرة · لقاء مستثمري EdTech · شراكات أكاديمية للتوسع في الشرق الأوسط",
+        sb3_l: "نموذج التوسع", foot_motto: "ذكاؤك، ومساحتك، وتفوقك",
+        foot_p: "تساعد Aula AI الطلاب على التركيز، ورؤية دروسهم بثلاثية الأبعاد، وفهمها بعمق — برمجيات 100% للفصول الذكية.",
+        back_top: "العودة إلى الأعلى"
+      },
+      en: {
+        nav_problem: "Problem", nav_solution: "Solution", nav_product: "System", nav_process: "How It Works",
+        nav_model: "Model", nav_market: "Target Market", nav_compare: "Comparison", nav_summit: "Web Summit & Q&A",
+        hero_origin: "Sultanate of Oman · B2B EdTech SaaS",
+        hero_motto: "Your Intelligence, Your Space, Your Excellence",
+        hero_desc: "100% software. We build an AI-powered software system connecting a student mobile app to the smart displays schools and universities already own — with zero new hardware.",
+        hero_btn1: "Explore 6-Step Workflow", hero_btn2: "Web Summit Qatar 2027",
+        prob_title: "The Problem", prob_sub: "Three daily classroom challenges that erode student focus and limit deep conceptual understanding.",
+        p1_title: "Constant Digital Distraction", p1_stat: "100% <small>Focus Loss</small>", p1_desc: "Phone notifications and distracting apps pull student attention away during active classroom sessions.",
+        p2_title: "Flat, Static Materials", p2_stat: "2D <small>Static PDFs</small>", p2_desc: "Lessons rely on flat PDFs lacking interactive 3D visualization that helps learners picture complex concepts.",
+        p3_title: "Surface-Level Learning", p3_stat: "Test Cramming", p3_desc: "Students memorize just to pass exams instead of building deep, lasting subject understanding.",
+        sol_title: "The Solution", sol_sub: "A unified software system linking a student mobile app with existing smart classroom displays.",
+        s1_t: "100% Software — Zero New Hardware", s1_d: "Installs and runs on the smart displays schools and universities already own — no screens, walls, or physical hardware.",
+        s2_t: "Mobile Sync & Distraction Blocking", s2_d: "A companion student phone app activates Focus Mode for the session length to block distracting apps.",
+        s3_t: "Instant PDF-to-3D & AI Voice Tutor", s3_d: "Turns flat PDFs into interactive 3D models on screen that students can rotate and converse with like a personal tutor.",
+        prod_title: "The Software System", prod_sub: "Interactive sync between the student smartphone and classroom display — interact with the preview below.",
+        sp1_k: "Product Scope", sp1_v: "100% Software (No Hardware)",
+        sp2_k: "Compatibility", sp2_v: "Existing Smart Displays + Student Smartphones",
+        sp3_k: "Core Capabilities", sp3_v: "Distraction Blocking + PDF-to-3D + AI Voice Tutor",
+        sp4_k: "Licensing Model", sp4_v: "Annual B2B SaaS License per Smart Classroom",
+        btn_m1: "Interactive 3D Model", btn_m2: "Focus Mode (Block Distractions)", btn_m3: "AI Voice Tutor",
+        proc_title: "How It Works", proc_sub: "From QR scan to saving the learning journey — six connected software steps in every session.",
+        st1_t: "Smart Entry", st1_d: "The student scans a QR code on screen and logs in with their academic ID.",
+        st2_t: "Upload Content", st2_d: "The teacher or student uploads the study material or chapter for the session.",
+        st3_t: "Focus Mode", st3_d: "Focus mode turns on in the student's phone, blocking distracting apps for the session.",
+        st4_t: "3D Interaction", st4_d: "AI converts a flat PDF into an interactive 3D model the student can control and talk to.",
+        st5_t: "Advanced Assessment", st5_d: "Tests real conceptual understanding rather than short-term exam memorization.",
+        st6_t: "Save Learning Journey", st6_d: "All session outputs are stored in the student's account for future review.",
+        bmc_title: "Business Model", bmc_sub: "Aula AI's scalable B2B EdTech SaaS framework per smart classroom.",
+        bmc_kp_t: "Key Partners", bmc_kp_1: "Public & Private K-12 Schools", bmc_kp_2: "Universities & Colleges", bmc_kp_3: "Learning & Training Centers",
+        bmc_ka_t: "Key Activities", bmc_ka_1: "PDF-to-3D AI Engine Development", bmc_ka_2: "Interactive AI Voice Tutor",
+        bmc_kr_t: "Key Resources", bmc_kr_1: "Software Engineering Team", bmc_kr_2: "Interactive AI & 3D Models",
+        bmc_vp_t: "Value Proposition", bmc_vp_1: "100% Software with zero new hardware cost", bmc_vp_2: "Phone distraction blocking during class", bmc_vp_3: "Instant PDF-to-3D interactive visualization", bmc_vp_4: "AI voice tutor & deep comprehension check",
+        bmc_cr_t: "Customer Relationships", bmc_cr_1: "School & University Pilot Programs", bmc_cr_2: "Flexible Annual SaaS Contracts",
+        bmc_ch_t: "Channels", bmc_ch_1: "Direct B2B Institutional Sales", bmc_ch_2: "Live Demos at EdTech Summits",
+        bmc_cs_t: "Customer Segments", bmc_cs_1: "K-12 Schools", bmc_cs_2: "Universities & Colleges", bmc_cs_3: "Learning Centers",
+        bmc_cost_t: "Cost Structure", bmc_cost_1: "Cloud Compute & AI Inference (3D & Voice)",
+        bmc_rev_t: "Revenue Streams (B2B SaaS)", bmc_rev_1: "Annual B2B SaaS license per smart classroom",
+        mkt_title: "Target Market & Expansion", mkt_sub: "Starting in Oman and expanding across the Middle East and North Africa.",
+        m1_n: "K-12 Schools", m1_d: "Interactive smart classrooms with zero hardware spend",
+        m2_n: "Universities & Colleges", m2_d: "3D visualization for engineering, medical & science courses",
+        m3_n: "Learning Centers", m3_d: "Focused sessions and deep comprehension tracking",
+        m4_n: "Oman & MENA", m4_d: "Scalable regional expansion per classroom",
+        mkt_banner: "Modular Growth: Because pricing is per smart classroom, a school can start small and scale smoothly.",
+        cmp_title: "Competitive Comparison", cmp_sub: "Aula AI unites three core capabilities into one classroom workflow without new hardware.",
+        th_c1: "Criteria", th_c3: "Traditional Smart Displays", th_c4: "Single-Purpose EdTech Apps",
+        tr1_1: "New Hardware Cost", tr1_2: "Zero (100% Software)", tr1_3: "High (new screens & devices)", tr1_4: "Limited to personal device only",
+        tr2_1: "Phone Distraction Blocking", tr2_2: "Automatic session-wide sync", tr2_3: "Not available", tr2_4: "Disconnected from classroom screen",
+        tr3_1: "Instant PDF-to-3D", tr3_2: "Real-time interactive 3D conversion", tr3_3: "Flat static file viewing only", tr3_4: "Pre-made static libraries",
+        tr4_1: "AI Voice Tutor", tr4_2: "Integrated with 3D model interaction", tr4_3: "Not available", tr4_4: "Isolated text chatbot",
+        sum_title: "Web Summit Qatar 2027 & Evaluator Q&A", sum_sub: "Ready to showcase our MVP live and connect with EdTech investors and academic institutions.",
+        qa1_q: "Question: Do you manufacture the screens?", qa1_a: "No, we are 100% software. Our platform runs on the smart displays schools and universities already own.",
+        qa2_q: "Question: What makes you unique?", qa2_a: "We combine distraction-blocking mobile sync, instant PDF-to-3D conversion, and an AI voice tutor in one classroom workflow, with no new hardware.",
+        qa3_q: "Question: Who is your target market and how do you make money?", qa3_a: "Our customers are K-12 schools, universities, and learning centers in Oman and the MENA region. We charge an annual B2B SaaS license per smart classroom.",
+        sb1_l: "Current Stage", sb1_v: "Building Prototype (MVP)",
+        sb2_l: "Web Summit Qatar 2027 Goals", sb2_v: "Showcase MVP Live · Meet EdTech Investors · Connect with Regional Academic Institutions",
+        sb3_l: "Scalable Model", foot_motto: "Your Intelligence, Your Space, Your Excellence",
+        foot_p: "Aula AI helps students focus, see their lessons in 3D, and understand them deeply — 100% software.",
+        back_top: "Back to Top"
+      }
+    };
+
+    let currentLang = "ar";
+    document.getElementById("langSwitch").addEventListener("click", () => {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      const isAr = currentLang === "ar";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = isAr ? "rtl" : "ltr";
+      document.body.classList.toggle("en", !isAr);
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (i18nData[currentLang][key]) el.innerHTML = i18nData[currentLang][key];
+      });
+    });
+
+    const cube3D = document.getElementById("cube3D");
+    const viewport3D = document.getElementById("viewport3D");
+    const screenModeLabel = document.getElementById("screenModeLabel");
+    viewport3D.addEventListener("mousemove", (e) => {
+      const rect = viewport3D.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      cube3D.style.transform = `perspective(400px) rotateX(${-y * 55}deg) rotateY(${x * 55}deg) scale(1.06)`;
+    });
+    viewport3D.addEventListener("mouseleave", () => { cube3D.style.transform = "none"; });
+
+    document.querySelectorAll(".stage-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".stage-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const mode = btn.getAttribute("data-mode");
+        if (mode === "3d") {
+          cube3D.textContent = "3D PDF";
+          screenModeLabel.textContent = currentLang === "ar" ? "وضع العرض: مجسم ثلاثي الأبعاد تفاعلي (3D)" : "Mode: Interactive 3D Model";
+        } else if (mode === "focus") {
+          cube3D.textContent = "FOCUS 🔒";
+          screenModeLabel.textContent = currentLang === "ar" ? "وضع التركيز: تم حجب التطبيقات المشتتة" : "Focus Mode: Distractions Blocked";
+        } else {
+          cube3D.textContent = "AI TUTOR";
+          screenModeLabel.textContent = currentLang === "ar" ? "المعلم الصوتي الذكي: اسأل المجسم" : "AI Voice Tutor Active";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
